@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Redakas.Results\Redakas.Results.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Redakas.Results" />
+  </ItemGroup>
+</Project>

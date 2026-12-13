@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- C# 15 union types need .NET 11. -->
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- x-release-please-start-version -->
+    <VersionPrefix>1.0.0</VersionPrefix>
+    <!-- x-release-please-end -->
+    <Description>Result types as C# 15 unions: Result&lt;T&gt; (a value or an Error) and Result (Success or an Error), with an Error that is a description and an ErrorType. No package dependencies, and System.Text.Json round-trips them.</Description>
+    <PackageTags>result;result-pattern;union;discriminated-union;error-handling</PackageTags>
+  </PropertyGroup>
+</Project>
